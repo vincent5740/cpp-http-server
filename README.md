@@ -20,7 +20,6 @@
 - 修复：无冒号或 key 为空返回 false；正常时输出 key 和 value
 
 ## 4. AI 审核记录
-
 （每次用 AI 生成代码后补：AI 生成了什么 → 哪里不对 → 我怎么改）
 
 - AI 生成了什么：`trim`、`parseHeaderLine` 以及 4 组请求头测试用例
